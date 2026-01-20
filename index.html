@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Background Remover</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="bg-animation"></div>
+
+  <header class="navbar">
+    <h1 class="logo">AI<span>Remove</span></h1>
+    <button class="nav-btn">Try Demo</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Remove Image Backgrounds <span>Instantly</span> Using AI</h2>
+      <p>Fast, accurate, one-click AI background remover for creators, students and businesses.</p>
+      <label class="upload-btn">
+        Upload Image
+        <input type="file" id="imageInput" accept="image/*" hidden />
+      </label>
+    </div>
+
+    <div class="hero-card">
+      <div class="preview">
+        <p id="previewText">Image preview will appear here</p>
+        <img id="previewImage" />
+      </div>
+      <button id="processBtn">Remove Background</button>
+      <button id="downloadBtn" disabled>Download Result</button>
+    </div>
+  </section>
+
+  <section class="how-it-works">
+    <h3>How It Works</h3>
+    <div class="steps">
+      <div class="step">📤 Upload Image</div>
+      <div class="step">🤖 AI Processing</div>
+      <div class="step">⬇️ Download Result</div>
+    </div>
+  </section>
+
+  <section class="features">
+    <h3>Features</h3>
+    <div class="feature-grid">
+      <div class="feature">High-quality AI removal</div>
+      <div class="feature">PNG transparent output</div>
+      <div class="feature">Fast processing</div>
+      <div class="feature">API-ready integration</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 AI Remove · API-Ready Frontend</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

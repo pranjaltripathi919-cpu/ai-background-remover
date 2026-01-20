@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: #0b0f1a;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.bg-animation {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at 20% 20%, #3b82f6, transparent 40%),
+              radial-gradient(circle at 80% 80%, #9333ea, transparent 40%);
+  filter: blur(120px);
+  z-index: -1;
+  animation: moveBg 10s infinite alternate;
+}
+
+@keyframes moveBg {
+  from { transform: scale(1); }
+  to { transform: scale(1.2); }
+}
+
+.navbar {
+  padding: 20px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo span {
+  color: #60a5fa;
+}
+
+.nav-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #3b82f6, #9333ea);
+  color: white;
+  cursor: pointer;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+  padding: 80px 40px;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+}
+
+.hero-text span {
+  color: #60a5fa;
+}
+
+.upload-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 15px 30px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #3b82f6, #9333ea);
+  cursor: pointer;
+}
+
+.hero-card {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 25px;
+  width: 320px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+  transition: transform 0.3s;
+}
+
+.hero-card:hover {
+  transform: translateY(-10px);
+}
+
+.preview {
+  height: 180px;
+  background: rgba(0,0,0,0.3);
+  border-radius: 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.preview img {
+  max-width: 100%;
+}
+
+.hero-card button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 20px;
+  background: #3b82f6;
+  color: white;
+  cursor: pointer;
+}
+
+.how-it-works, .features {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.steps, .feature-grid {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.step, .feature {
+  background: rgba(255,255,255,0.08);
+  padding: 15px 25px;
+  border-radius: 15px;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  opacity: 0.6;
+}
